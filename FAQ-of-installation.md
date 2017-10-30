@@ -24,7 +24,7 @@ gem install rails -v 4.2.5.2
 
 [Ubantu postgresql installation guide](https://tecadmin.net/install-postgresql-server-on-ubuntu/)
 
-## `执行bundle install卡住了`
+## 执行bundle install卡住了
 
 网络原因导致rubygems可能被墙了，国内有同步更新的源ruby-china，换源即可，具体操作如下：
 
