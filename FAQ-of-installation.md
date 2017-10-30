@@ -30,6 +30,8 @@ gem install rails -v 4.2.5.2
 
 修改项目根目录下Gemfile文件的第一行：由原来的`source 'https://rubygems.org'`变为`source 'https://gems.ruby-china.org'`
 
+## 系统环境变量无法找到ruby/rails：The program 'ruby/rails' is currently not installed.
 
+执行前加上rvm的path`source /home/peng/.rvm/scripts/rvm`，只对当前终端有效，若要设为永久，请把rvm路径加到系统环境变量中，具体操作自行谷歌
 
 
